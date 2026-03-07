@@ -1,6 +1,7 @@
-<img width="1442" height="3202" alt="localhost_62859_(Samsung Galaxy S20 Ultra)" src="https://github.com/user-attachments/assets/dd71ce92-c51c-4c1c-9d44-8a9d9491083b" />## Mobile Application with Flutter&Dart
+## Mobile Application with Flutter&Dart
 
 ## UI Ouly HomeUi, SigninUi, SignupUi
+<img width="250" src="https://github.com/user-attachments/assets/dd71ce92-c51c-4c1c-9d44-8a9d9491083b" />
 <img width="250" src="https://github.com/user-attachments/assets/8e9b8dd0-ee5b-46ab-90a6-7ea596b394fa" />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img width="250" src="https://github.com/user-attachments/assets/cdec0066-d1a1-482c-8e06-39254f1885f2" />
